@@ -1,0 +1,5 @@
+# Default owner for everything in the repo
+* @live-by-bsd
+# Specific owners for folders or file types
+*.js @thelabcity
+/ @live-by-bsd @vikasy
