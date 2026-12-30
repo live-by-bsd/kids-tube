@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>KidsTube</title>
+<style>body{margin:0;font:14px Roboto,Arial,sans-serif;color:#0f0f0f;background:#fff}
+button,input{font:inherit;padding:8px 16px;border-radius:20px;border:1px solid #ccc;background:#f2f2f2;cursor:pointer}
+header{position:sticky;top:0;z-index:2;background:#fff;display:flex;gap:16px;align-items:center;justify-content:space-between;padding:10px 16px}
+.logo{font-size:20px;font-weight:700;letter-spacing:-1px}.logo b{background:#f00;color:#fff;border-radius:7px;padding:1px 8px;margin-right:4px}
+#search{flex:0 1 520px;background:#fff;cursor:text}.body{display:flex}aside{width:200px;flex:none;padding:8px}aside button{display:block;width:100%;text-align:left;border:0;background:none;border-radius:10px}aside button:hover{background:#f2f2f2}
+main{flex:1;padding:16px;min-width:0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 16px}
+.card{border:0;background:none;padding:0;text-align:left;border-radius:0}.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}.card span{display:block;color:#606060}.card strong{display:block}
+.banner{height:120px;border-radius:14px;background:#e5e5e5}.av{display:inline-grid;place-items:center;width:72px;height:72px;border-radius:50%;background:#065fd4;color:#fff;font-size:32px;margin-right:14px}
+.watch{display:flex;gap:24px;flex-wrap:wrap}.left{flex:3 1 520px}.next{flex:1 1 260px}.next .card{display:flex;gap:8px;margin-bottom:10px}.next img{width:140px}
+.player{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}.player iframe,.shield{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bar{display:flex;gap:10px;align-items:center;margin-top:8px}.bar input{flex:1;padding:0}</style>
+<header><span class="logo"><b>▶</b>KidsTube</span><input id="search" placeholder="Search"><nav id="nav"></nav></header>
+<div class="body"><aside id="side"></aside><main id="main"></main></div><script src="ui.js"></script>

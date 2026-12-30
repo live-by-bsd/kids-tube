@@ -1,0 +1,1 @@
+{"name":"kidstube","productName":"KidsTube","version":"1.0.0","main":"main.js","scripts":{"start":"electron .","test":"node --test","dist":"electron-builder"},"devDependencies":{"electron":"^45.8.3","electron-builder":"^26"},"build":{"appId":"local.kidstube","files":["*.js","index.html"],"mac":{"target":"dmg"},"win":{"target":"nsis"},"linux":{"target":"AppImage"}}}
