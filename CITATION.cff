@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 authors:
-  - family-names: "Doe"
-    given-names: "Jane"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Naom"
+    given-names: "Yadav-Heera"
+    orcid: "https://orcid.org/norcid"
 title: "My Research Software"
-version: 1.0.0
+version: 1.4.0
 date-released: 2026-12-30
 url: "https://github.com"
